@@ -1,0 +1,125 @@
+*{
+    font-family: "Merriweather", serif;
+}
+body{
+    background-color: #f0ecec;
+}
+.header{
+   background-color:rgb(24, 72, 123);
+   text-align: center;
+   border-radius: 20px 20px;
+   padding: 20px 20px;
+   color: #fff;
+}
+.btn{
+    background-color:rgb(42, 86, 133);
+color: #fff;
+padding: 10px 20px;
+border-radius: 20px;
+text-decoration: none;
+}
+.head{
+    color: #838080;
+}
+.about-me{
+    background-color:#fff;
+    border-radius: 20px;
+    padding: auto;
+    margin-top: 20px;
+}
+.about-me img{
+    width: 200px;
+   height: 200px;
+   border-radius: 50%;
+   float: left;
+   margin-right: 20px;
+margin-bottom: 10px;
+}
+.about-me h2{
+color:rgb(24, 72, 123) ;
+   padding-top: 10px;
+   padding-left: 10px;
+}
+hr{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+span{
+    color:rgb(24, 72, 123) ;
+}
+.about{
+    line-height: 30px;
+}
+
+.visit{
+    background-color:rgb(24, 72, 123) ;
+    border-radius: 5px;
+    padding: 10px;
+   
+}
+.container{
+    margin-left: 20px;
+}
+.clear{
+    clear: both;
+}
+.skills{
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+h2{
+    color:rgb(24, 72, 123) ;
+}
+.section{
+   background-color: #e1e1e1;
+    width: 25%;
+    border-radius: 20px;
+ 
+ padding: 10px;
+}
+.container2{
+   display: flex;
+   gap: 20px;
+
+}
+.exp{
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+.senior{
+    background-color: #e1e1e1;
+    border-radius: 20px;
+    border-left: 6px solid rgb(24, 72, 123);
+    padding: 20px;
+}
+.senior img{
+    width: 100px;
+    float: left;
+}
+.container3{
+    margin-left: 120px;
+}
+.space{
+    margin-top: 20px;
+}
+.contact{
+    background-color:rgb(24, 72, 123) ;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+
+}
+.con{
+    color: #fff;
+}
+.end{
+    background-color:rgb(7, 26, 53) ;
+    color: #fff;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+}
